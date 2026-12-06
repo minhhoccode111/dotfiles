@@ -56,7 +56,7 @@ fi
 # Tool-specific completions
 _source_if_exists ~/.fzf.bash                             # fzf
 _source_if_exists ~/.cargo/env                            # rustup
-_source_if_exists ~/.dart-cli-completion/bash-config.bash # Dart
+# _source_if_exists ~/.dart-cli-completion/bash-config.bash # Dart
 _source_dir_files "$HOME/shell" "*.bash"                  # Custom shell completions
 complete -C /home/mhc/go/bin/gocomplete go
 
